@@ -181,7 +181,7 @@ class SuperKeyboardPlugin: FlutterPlugin, ActivityAware, DefaultLifecycleObserve
     // Track keyboard fully open, fully closed, and height.
     ViewCompat.setWindowInsetsAnimationCallback(
       mainView!!,
-      object : WindowInsetsAnimationCompat.Callback(DISPATCH_MODE_STOP) {
+      object : WindowInsetsAnimationCompat.Callback(DISPATCH_MODE_CONTINUE_ON_SUBTREE) {
         override fun onPrepare(
           animation: WindowInsetsAnimationCompat
         ) {
